@@ -37,12 +37,6 @@
 </div>
 
 <hr />
-
-## Stats & Ranking
-
-
-  <!-- Lenguajes más usados en repositorios -->
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Josh1xs&layout=compact&theme=dark&hide_border=false&langs_count=8" alt="Josh1xs Most Used Languages" />
 </div>
 
 <hr />
