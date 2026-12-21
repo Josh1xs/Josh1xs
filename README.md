@@ -10,7 +10,8 @@
     "languages": ["JavaScript", "Java", "SQL", "Python"],
     "frameworks": ["React", "Node.js", "Express", "Spring Boot"],
     "databases": ["MongoDB", "MySQL", "Oracle"],
-    "ui_ux": ["Figma", "Bootstrap"]
+    "ui_ux": ["Figma", "Bootstrap"],
+    "tools": ["Git", "GitHub"]
   },
   "environment": {
     "os": "Windows 11 / Fedora"
