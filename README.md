@@ -1,3 +1,4 @@
+```json
 {
   "identity": {
     "username": "Josh1xs",
@@ -12,13 +13,14 @@
     "ui_ux": ["Figma", "Bootstrap"]
   },
   "environment": {
-    "os": "Fedora"
+    "os": "Windows 11 / Fedora"
   },
   "interests": {
-    "hobbies": ["Cine", "Gaming", "Salir con amigos"]
+    "hobbies": ["Movies", "Gaming", "Hanging out with friends"]
   },
   "contact": {
     "email": "m4valor@gmail.com",
     "instagram": "@josh103_"
   }
 }
+```
