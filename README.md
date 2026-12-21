@@ -17,7 +17,7 @@
     "os": "Windows 11 / Fedora"
   },
   "interests": {
-    "hobbies": ["Movies", "Read",Gaming", "Hanging out with friends"]
+    "hobbies": ["Movies", "Read","Gaming", "Hanging out with friends"]
   },
   "contact": {
     "email": "m4valor@gmail.com",
